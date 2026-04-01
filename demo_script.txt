@@ -1,0 +1,23 @@
+MINUTE 1 — THE PROBLEM
+"Every enterprise security deal comes with a questionnaire. 
+Security teams spend 20-40 hours answering the same questions 
+manually every time. ClearVault fixes that."
+
+MINUTE 2 — UPLOAD
+- Click Upload Policies → upload security_policy.txt
+- Click Upload Questionnaire → upload questionnaire.txt
+- Show questions appearing
+
+MINUTE 3 — ANSWERS
+- Click Q-001 → show HIGH confidence answer + source
+- Click Q-003 → show MEDIUM confidence answer
+- Click Q-005 → show flagged LOW confidence warning
+"38 out of 47 answered automatically. 9 flagged for human review."
+
+MINUTE 4 — TECH (A speaks)
+"AWS Bedrock Knowledge Base, Textract, Claude Sonnet 4, 
+Titan Embeddings. Fully serverless."
+
+MINUTE 5 — IMPACT
+"20-40 hours becomes under 1 hour. 
+$160,000 annual savings per company."

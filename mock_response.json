@@ -1,0 +1,52 @@
+{
+  "answers": [
+    {
+      "question_id": "Q-001",
+      "question_text": "Do you encrypt data at rest?",
+      "answer": "Yes. All data at rest is encrypted using AES-256 encryption as specified in our Data Security Policy.",
+      "confidence": 0.96,
+      "confidence_label": "HIGH",
+      "source": "Data Security Policy v2.3 §4.1",
+      "flagged": false
+    },
+    {
+      "question_id": "Q-002",
+      "question_text": "Do you have a disaster recovery plan?",
+      "answer": "Yes. Our disaster recovery plan is tested bi-annually with an RTO of 4 hours and RPO of 1 hour.",
+      "confidence": 0.85,
+      "confidence_label": "HIGH",
+      "source": "Business Continuity Policy §6.2",
+      "flagged": false
+    },
+    {
+      "question_id": "Q-003",
+      "question_text": "Do you conduct regular security audits?",
+      "answer": "Yes. We conduct quarterly internal audits and annual third-party penetration tests.",
+      "confidence": 0.65,
+      "confidence_label": "MEDIUM",
+      "source": "Security Audit Policy §3.1",
+      "flagged": false
+    },
+    {
+      "question_id": "Q-004",
+      "question_text": "Is access to sensitive data logged?",
+      "answer": "All access to sensitive data is logged and monitored via our SIEM solution.",
+      "confidence": 0.85,
+      "confidence_label": "HIGH",
+      "source": "Access Control Policy §5.4",
+      "flagged": false
+    },
+    {
+      "question_id": "Q-005",
+      "question_text": "Do you have an incident response policy?",
+      "answer": "Unable to find specific details in the provided documentation.",
+      "confidence": 0.30,
+      "confidence_label": "LOW",
+      "source": "N/A",
+      "flagged": true
+    }
+  ],
+  "total": 5,
+  "auto_answered": 4,
+  "flagged_count": 1
+}

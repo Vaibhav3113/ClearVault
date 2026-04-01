@@ -1,0 +1,12 @@
+SOC 2 SECURITY QUESTIONNAIRE
+
+Q-001. Do you encrypt data at rest?
+Q-002. Do you have a disaster recovery plan?
+Q-003. Do you conduct regular security audits?
+Q-004. Is access to sensitive data logged?
+Q-005. Do you have an incident response policy?
+Q-006. Do you use multi-factor authentication?
+Q-007. How are encryption keys managed?
+Q-008. What is your RTO and RPO?
+Q-009. How quickly are security incidents reported?
+Q-010. Do you conduct penetration testing?

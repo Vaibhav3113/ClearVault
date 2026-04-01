@@ -1,0 +1,26 @@
+INFORMATION SECURITY POLICY v2.3
+
+1. DATA ENCRYPTION
+All data at rest is encrypted using AES-256 encryption.
+All data in transit is encrypted using TLS 1.2 or higher.
+Encryption keys are managed through AWS KMS.
+
+2. ACCESS CONTROL
+Access to sensitive data is role-based and follows least privilege.
+All access to sensitive data is logged and monitored via SIEM.
+Multi-factor authentication is required for all privileged accounts.
+
+3. DISASTER RECOVERY
+Recovery Time Objective (RTO): 4 hours.
+Recovery Point Objective (RPO): 1 hour.
+Disaster recovery plan is tested bi-annually.
+
+4. SECURITY AUDITS
+Internal security audits are conducted quarterly.
+Annual third-party penetration tests are performed.
+All findings are tracked and remediated within 30 days.
+
+5. INCIDENT RESPONSE
+Security incidents must be reported within 24 hours.
+Incident response team is available 24/7.
+Post-incident reviews are conducted within 5 business days.
