@@ -14,7 +14,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-client = Groq(api_key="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")
+client = Groq(api_key="GROQ_KEY_HERE")
 
 POLICY_CONTEXT = """
 ACME Company Security Policy v1.0
